@@ -1,0 +1,17 @@
+[project]
+name = "marketmind-document-rag"
+version = "1.0.0"
+description = "Custom document-grounded RAG assistant with chunk citations and evaluation"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "openai>=1.30",
+    "pypdf>=4.2",
+    "python-dotenv>=1.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=3.0",
+    "streamlit>=1.35",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
