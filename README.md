@@ -90,18 +90,6 @@ Install Poppler as required by `pdf2image`, ensure Tesseract is on PATH, then ad
 - [ ] Run `uv run pytest -q`.
 - [ ] Add final metrics.
 
-## Results
-
-Fill this section only after running the final evaluation and cost scripts.
-
-| Measure | Final measured value |
-|---|---|
-| Documents | Pending local run |
-| Chunks | Pending local run |
-| Golden questions | 20 |
-| Vector Recall@5 | Pending local run |
-| Hybrid Recall@5 | Pending local run |
-| Average cost / answer | Pending 10-answer sample |
 
 ## Limitations and decisions
 
@@ -109,3 +97,9 @@ Fill this section only after running the final evaluation and cost scripts.
 - The supplied PDF is text-based; OCR support is optional and requires local OCR dependencies.
 - Retrieval scores are not calibrated probabilities. The evidence threshold is configurable and should be tested against both answerable and unanswerable questions.
 - The language model can still make mistakes; citations and the refusal rule make its evidence traceable but do not guarantee factual correctness.
+
+## live link
+https://document-rag-bx-cr4chomtaszotnfr6uh8ib.streamlit.app/
+
+## Author
+Ezza Saeed
